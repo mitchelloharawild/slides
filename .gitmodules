@@ -168,3 +168,7 @@
 	path = UoM2026
 	url = git@github.com:mitchelloharawild/talk-graph-temporal-uom2026.git
 	branch = gh-pages
+[submodule "UoA2026"]
+	path = UoA2026
+	url = git@github.com:mitchelloharawild/talk-graph-temporal-uoa2026.git
+	branch = gh-pages
