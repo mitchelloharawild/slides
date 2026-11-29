@@ -176,3 +176,7 @@
 	path = acefa-crps
 	url = git@github.com:mitchelloharawild/talk-acefa-crps.git
 	branch = gh-pages
+[submodule "oceaniar-mixcel"]
+	path = oceaniar-mixcel
+	url = git@github.com:mitchelloharawild/talk-oceaniar-mixcel.git
+	branch = gh-pages
