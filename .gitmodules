@@ -180,3 +180,7 @@
 	path = oceaniar-mixcel
 	url = git@github.com:mitchelloharawild/talk-oceaniar-mixcel.git
 	branch = gh-pages
+[submodule "wombat2026"]
+	path = wombat2026
+	url = git@github.com:mitchelloharawild/talk-mixtime-wombat26.git
+	branch = gh-pages
