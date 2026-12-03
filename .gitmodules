@@ -184,3 +184,7 @@
 	path = wombat2026
 	url = git@github.com:mitchelloharawild/talk-mixtime-wombat26.git
 	branch = gh-pages
+[submodule "wombat2026-event"]
+	path = wombat2026-event
+	url = git@github.com:mitchelloharawild/talk-wombat-2026.git
+	branch = gh-pages
